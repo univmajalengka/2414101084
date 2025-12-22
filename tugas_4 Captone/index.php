@@ -6,21 +6,21 @@ $packages = [
         "slug" => "air-terjun",
         "image" => "assets/air_terjun.jpg",
         "description" => "Nikmati petualangan alam dengan trekking ringan menuju air terjun jernih dan spot foto estetis.",
-        "youtube" => "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        "youtube" => "https://youtu.be/nlbHI2R2Kno?si=kZFNOJQXNFQSb6i-"
     ],
     [
         "name" => "Sunrise Bukit Kambo",
         "slug" => "bukit-kambo",
         "image" => "assets/bukit_kambo.jpg",
         "description" => "Pendakian singkat untuk melihat matahari terbit, cocok untuk konten kreator dan keluarga.",
-        "youtube" => "https://www.youtube.com/watch?v=ysz5S6PUM-U"
+        "youtube" => "https://youtu.be/ZvqY-unmviw?si=-k_uF_7mkI_mBH49"
     ],
     [
         "name" => "Pantai Labombo Chill",
         "slug" => "pantai-labombo",
         "image" => "assets/pantai_labombo.jpg",
         "description" => "Santai di pantai berpasir putih, lengkap dengan aktivitas banana boat dan kuliner UMKM lokal.",
-        "youtube" => "https://www.youtube.com/watch?v=oHg5SJYRHA0"
+        "youtube" => "https://youtu.be/Nun0GTepJRw?si=eFfPTKpAy3gJ8UsR"
     ]
 ];
 ?>
